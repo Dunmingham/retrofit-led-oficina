@@ -28,7 +28,7 @@ Alterar a potência do LED para 18 W e o fluxo para 2.000 lm na aba `Premissas`.
 
 ## Evidência
 - Planilha: `04_Estudo_viabilidade_retrofit_LED.xlsx`, aba `Verificacao`
-- A captura da aba ainda precisa ser registrada na [Issue T6](https://github.com/Dunmingham/retrofit-led-oficina/issues/12), junto com a revisão do colega.
+- [Revisão do João na Issue T6](https://github.com/Dunmingham/retrofit-led-oficina/issues/12#issuecomment-7449577340) e [histórico da tarefa](../historico/historico_T6.jpg).
 
 ## Limitações
 - Fatores de utilização e manutenção estimados, não calculados por software (DIALux)
