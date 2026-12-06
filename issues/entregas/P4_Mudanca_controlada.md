@@ -1,7 +1,7 @@
 ## Solicitação de mudança SM-01
 - **Origem:** tarefa T2 (cálculo luminotécnico), risco R1 materializado
-- **Solicitante:** @USUARIO_LUCAS
-- **Data:** 08/12/2026
+- **Solicitante:** Lucas Dunmingham
+- **Data prevista no roteiro:** 08/12/2026
 
 ### Descrição
 O escopo inicial previa tubos LED T8 de **18 W (2.000 lm)**. Pelo método dos lúmens, essa opção dá **384 lux**, abaixo do requisito de 500 lux e da iluminação atual (518 lux).
@@ -20,7 +20,7 @@ O escopo inicial previa tubos LED T8 de **18 W (2.000 lm)**. Pelo método dos l�
 
 ### Decisão
 - [x] **Aprovada.** A opção de 18 W não atende ao requisito técnico, e o aumento de custo é pequeno diante do benefício anual.
-- Decidido por: @USUARIO_JOAO e @USUARIO_LUCAS (registrem a concordância em comentário)
+- Confirmação da decisão simulada: João Vytor e Lucas Dunmingham (registrem a concordância em comentário)
 
 ### Ações
 1. Atualizar a premissa na planilha (aba Premissas)

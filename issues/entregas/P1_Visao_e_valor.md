@@ -25,4 +25,4 @@ Com um investimento estimado em menos de R$ 5 mil, cortar cerca de 45% da potên
 - Payback simples menor que o horizonte de análise
 
 ## Responsáveis
-@USUARIO_JOAO e @USUARIO_LUCAS
+João Vytor e Lucas Dunmingham

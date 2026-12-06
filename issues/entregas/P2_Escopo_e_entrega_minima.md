@@ -18,12 +18,12 @@ Planilha de viabilidade com o cálculo luminotécnico e a verificação automát
 ## Tarefas do grupo
 | # | Tarefa | Responsável | Prazo | Resultado esperado | Issue |
 |---|---|---|---|---|---|
-| T1 | Levantamento da instalação atual | @USUARIO_JOAO | 07/12/2026 | Inventário e premissas de uso | LINK_T1 |
-| T2 | Cálculo luminotécnico e especificação do LED | @USUARIO_LUCAS | 08/12/2026 | Especificação que atende a 500 lux | LINK_T2 |
-| T3 | Orçamento e pesquisa de preços | @USUARIO_JOAO | 08/12/2026 | Investimento total com contingência | LINK_T3 |
-| T4 | Planilha de viabilidade e cenários | @USUARIO_LUCAS | 10/12/2026 | VPL, TIR, payback e 3 cenários | LINK_T4 |
-| T5 | Plano de execução, segurança e descarte | @USUARIO_JOAO | 10/12/2026 | Cronograma, APR/NR-10, logística reversa | LINK_T5 |
-| T6 | Teste/verificação da solução | @USUARIO_LUCAS | 11/12/2026 | Relatório com 9 critérios avaliados | LINK_T6 |
-| T7 | Revisão cruzada, histórico e README final | @USUARIO_JOAO | 12/12/2026 | Repositório pronto para entrega | LINK_T7 |
+| T1 | Levantamento da instalação atual | João Vytor | 07/12/2026 | Inventário e premissas de uso | [#7](https://github.com/Dunmingham/retrofit-led-oficina/issues/7) |
+| T2 | Cálculo luminotécnico e especificação do LED | Lucas Dunmingham | 08/12/2026 | Especificação que atende a 500 lux | [#8](https://github.com/Dunmingham/retrofit-led-oficina/issues/8) |
+| T3 | Orçamento e pesquisa de preços | João Vytor | 08/12/2026 | Investimento total com contingência | [#9](https://github.com/Dunmingham/retrofit-led-oficina/issues/9) |
+| T4 | Planilha de viabilidade e cenários | Lucas Dunmingham | 10/12/2026 | VPL, TIR, payback e 3 cenários | [#10](https://github.com/Dunmingham/retrofit-led-oficina/issues/10) |
+| T5 | Plano de execução, segurança e descarte | João Vytor | 10/12/2026 | Cronograma, APR/NR-10, logística reversa | [#11](https://github.com/Dunmingham/retrofit-led-oficina/issues/11) |
+| T6 | Teste/verificação da solução | Lucas Dunmingham | 11/12/2026 | Relatório com 9 critérios avaliados | [#12](https://github.com/Dunmingham/retrofit-led-oficina/issues/12) |
+| T7 | Revisão cruzada, histórico e README final | João Vytor | 12/12/2026 | Repositório pronto para entrega | [#13](https://github.com/Dunmingham/retrofit-led-oficina/issues/13) |
 
 > Prazos sugeridos: ajustem à data real de entrega.
