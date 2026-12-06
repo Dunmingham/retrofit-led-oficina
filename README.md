@@ -4,7 +4,7 @@ Trabalho de Viabilidade Econômica e Gerenciamento de Projetos de Engenharia, co
 
 O estudo usa uma oficina simulada de 200 m² com 40 luminárias e 80 tubos fluorescentes. A proposta é aproveitar as luminárias e trocar os tubos por LED de 24 W. Pelos cálculos, a potência instalada cai de 3,52 para 1,92 kW (45,5%) e a iluminação chega a 518 lux, acima da meta de 500 lux.
 
-No cenário base, a troca custa R$ 4.301,00 e gera um benefício estimado de R$ 4.720,54 por ano. O retorno simples é de cerca de 11 meses. Em cinco anos, à taxa de 12% ao ano, o VPL é de R$ 12.715,51 e a TIR é de 106,9%. No cenário pessimista, o VPL fica em R$ 4.668,36. Os preços usados são valores de referência.
+No cenário base, a troca custa R$ 4.301,00 e gera um benefício estimado de R$ 4.720,54 por ano. O retorno simples é de cerca de 11 meses. Em cinco anos, à taxa de 12% ao ano, o VPL é de R$ 12.715,50 e a TIR é de 106,9%. No cenário pessimista, o VPL fica em R$ 4.668,36. Os preços usados são valores de referência.
 
 ## Equipe
 
