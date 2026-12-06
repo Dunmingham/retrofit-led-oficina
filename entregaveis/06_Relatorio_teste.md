@@ -15,7 +15,7 @@ Teste por cálculo, já que o caso é simulado e o roteiro não exige instalaç�
 | 2 | LED 18 W do escopo inicial reprovado (justifica P4) | 384 lux | < 500 lux | APROVADO |
 | 3 | Iluminância com LED não inferior à atual | 518 lux | ≥ 518 lux | APROVADO |
 | 4 | Redução da potência instalada | 45,5% | ≥ 30% | APROVADO |
-| 5 | VPL no cenário base | R$ 12.715,51 | > 0 | APROVADO |
+| 5 | VPL no cenário base | R$ 12.715,50 | > 0 | APROVADO |
 | 6 | VPL no cenário pessimista | R$ 4.668,36 | > 0 | APROVADO |
 | 7 | TIR maior que a TMA | 106,9% | > 12% | APROVADO |
 | 8 | Payback simples menor que o horizonte | 0,91 ano | < 5 anos | APROVADO |
@@ -28,7 +28,7 @@ Alterar a potência do LED para 18 W e o fluxo para 2.000 lm na aba `Premissas`.
 
 ## Evidência
 - Planilha: `04_Estudo_viabilidade_retrofit_LED.xlsx`, aba `Verificacao`
-- Captura da aba anexada no comentário da Issue T6
+- A captura da aba ainda precisa ser registrada na [Issue T6](https://github.com/Dunmingham/retrofit-led-oficina/issues/12), junto com a revisão do colega.
 
 ## Limitações
 - Fatores de utilização e manutenção estimados, não calculados por software (DIALux)
