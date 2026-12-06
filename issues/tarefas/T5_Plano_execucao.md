@@ -1,4 +1,4 @@
-**Responsável:** @USUARIO_JOAO · **Prazo:** 10/12/2026 · **Entrega vinculada:** P3
+**Responsável:** João Vytor · **Prazo:** 10/12/2026 · **Entrega vinculada:** P3
 
 ## Resultado esperado
 Plano de execução do retrofit com cronograma, procedimento de segurança (NR-10), checklist de execução e logística reversa.
@@ -10,4 +10,4 @@ Plano de execução do retrofit com cronograma, procedimento de segurança (NR-1
 - [ ] Sequência de execução por etapas, com duração
 - [ ] Medidas de segurança (desenergização, bloqueio, EPI)
 - [ ] Destino das lâmpadas fluorescentes com comprovante
-- [ ] Revisado e comentado por @USUARIO_LUCAS
+- [ ] Revisado e comentado por Lucas Dunmingham

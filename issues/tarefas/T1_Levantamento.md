@@ -1,4 +1,4 @@
-**Responsável:** @USUARIO_JOAO · **Prazo:** 07/12/2026 · **Entrega vinculada:** P2
+**Responsável:** João Vytor · **Prazo:** 07/12/2026 · **Entrega vinculada:** P2
 
 ## Resultado esperado
 Inventário da iluminação atual: dimensões do ambiente, número de luminárias e lâmpadas, potência (lâmpada + reator), horas de uso e histórico de trocas.
@@ -10,4 +10,4 @@ Inventário da iluminação atual: dimensões do ambiente, número de luminária
 - [ ] Dimensões e altura útil registradas
 - [ ] Potência total instalada calculada (kW)
 - [ ] Horas/ano justificadas
-- [ ] Revisado e comentado por @USUARIO_LUCAS
+- [ ] Revisado e comentado por Lucas Dunmingham
