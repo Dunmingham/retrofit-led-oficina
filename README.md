@@ -51,17 +51,17 @@
 
 | # | Tarefa | Responsável | Evidência | Situação | Issue |
 |---|---|---|---|---|---|
-| T1 | [Levantamento da instalação atual](issues/tarefas/T1_Levantamento.md) | João Vytor | [01_Levantamento](entregaveis/01_Levantamento_instalacao_atual.md) | Evidência local disponível | [#7](https://github.com/Dunmingham/retrofit-led-oficina/issues/7) |
-| T2 | [Cálculo luminotécnico e especificação do LED](issues/tarefas/T2_Luminotecnico.md) | Lucas Dunmingham | [02_Especificacao](entregaveis/02_Especificacao_tecnica_LED.md) | Evidência local disponível | [#8](https://github.com/Dunmingham/retrofit-led-oficina/issues/8) |
-| T3 | [Orçamento e pesquisa de preços](issues/tarefas/T3_Orcamento.md) | João Vytor | [03_Orcamento](entregaveis/03_Orcamento.md) | Evidência local disponível | [#9](https://github.com/Dunmingham/retrofit-led-oficina/issues/9) |
-| T4 | [Planilha de viabilidade e cenários](issues/tarefas/T4_Viabilidade.md) | Lucas Dunmingham | [04_Estudo_viabilidade](entregaveis/04_Estudo_viabilidade_retrofit_LED.xlsx) | Evidência local disponível | [#10](https://github.com/Dunmingham/retrofit-led-oficina/issues/10) |
-| T5 | [Plano de execução, segurança e descarte](issues/tarefas/T5_Plano_execucao.md) | João Vytor | [05_Plano_execucao](entregaveis/05_Plano_execucao_e_descarte.md) | Evidência local disponível | [#11](https://github.com/Dunmingham/retrofit-led-oficina/issues/11) |
-| T6 | [Teste/verificação da solução](issues/tarefas/T6_Teste.md) | Lucas Dunmingham | [06_Relatorio_teste](entregaveis/06_Relatorio_teste.md) + aba Verificacao | Evidência local disponível | [#12](https://github.com/Dunmingham/retrofit-led-oficina/issues/12) |
-| T7 | [Revisão cruzada, histórico e README final](issues/tarefas/T7_Revisao_README.md) | João Vytor | [historico](historico/) + README | Revisão e histórico pendentes | [#13](https://github.com/Dunmingham/retrofit-led-oficina/issues/13) |
+| T1 | [Levantamento da instalação atual](issues/tarefas/T1_Levantamento.md) | João Vytor | [01_Levantamento](entregaveis/01_Levantamento_instalacao_atual.md) | Concluída | [#7](https://github.com/Dunmingham/retrofit-led-oficina/issues/7) |
+| T2 | [Cálculo luminotécnico e especificação do LED](issues/tarefas/T2_Luminotecnico.md) | Lucas Dunmingham | [02_Especificacao](entregaveis/02_Especificacao_tecnica_LED.md) | Em revisão | [#8](https://github.com/Dunmingham/retrofit-led-oficina/issues/8) |
+| T3 | [Orçamento e pesquisa de preços](issues/tarefas/T3_Orcamento.md) | João Vytor | [03_Orcamento](entregaveis/03_Orcamento.md) | Concluída | [#9](https://github.com/Dunmingham/retrofit-led-oficina/issues/9) |
+| T4 | [Planilha de viabilidade e cenários](issues/tarefas/T4_Viabilidade.md) | Lucas Dunmingham | [04_Estudo_viabilidade](entregaveis/04_Estudo_viabilidade_retrofit_LED.xlsx) | Concluída | [#10](https://github.com/Dunmingham/retrofit-led-oficina/issues/10) |
+| T5 | [Plano de execução, segurança e descarte](issues/tarefas/T5_Plano_execucao.md) | João Vytor | [05_Plano_execucao](entregaveis/05_Plano_execucao_e_descarte.md) | Concluída | [#11](https://github.com/Dunmingham/retrofit-led-oficina/issues/11) |
+| T6 | [Teste/verificação da solução](issues/tarefas/T6_Teste.md) | Lucas Dunmingham | [06_Relatorio_teste](entregaveis/06_Relatorio_teste.md) + aba Verificacao | Em revisão | [#12](https://github.com/Dunmingham/retrofit-led-oficina/issues/12) |
+| T7 | [Revisão cruzada, histórico e README final](issues/tarefas/T7_Revisao_README.md) | João Vytor | [historico](historico/) + README | A fazer | [#13](https://github.com/Dunmingham/retrofit-led-oficina/issues/13) |
 
 ## Situação final
 
-- **Estudo simulado:** textos de P1 a P6 e evidências técnicas disponíveis. A simulação atendeu aos 9 critérios de teste ([relatório](entregaveis/06_Relatorio_teste.md)).
+- **Estudo simulado:** P1 a P5 estão concluídas. A P6 está em revisão junto com o cálculo de iluminação e o teste. A simulação atendeu aos 9 critérios de teste ([relatório](entregaveis/06_Relatorio_teste.md)).
 - **Mudança aprovada:** SM-01, troca do tubo LED de 18 W por 24 W, porque a opção inicial dava 384 lux, abaixo do requisito de 500 lux ([P4](issues/entregas/P4_Mudanca_controlada.md)).
 - **Cancelado:** SM-02, inclusão de sensores de presença no depósito. Ficou fora do escopo por falta de dados de ocupação e virou recomendação futura.
 - **Pendente (fora do escopo acadêmico):** trocar os preços de referência por cotações formais e medir a iluminância com luxímetro, caso o retrofit seja implantado de fato.
