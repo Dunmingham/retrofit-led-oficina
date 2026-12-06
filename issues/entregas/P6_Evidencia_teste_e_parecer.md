@@ -8,7 +8,7 @@
 | 2 | LED 18 W reprovado (justifica P4) | 384 lux | < 500 lux | ✅ |
 | 3 | Iluminância com LED ≥ atual | 518 lux | 518 lux | ✅ |
 | 4 | Redução de potência ≥ 30% | 45,5% | 30% | ✅ |
-| 5 | VPL base > 0 | R$ 12.715,51 | 0 | ✅ |
+| 5 | VPL base > 0 | R$ 12.715,50 | 0 | ✅ |
 | 6 | VPL pessimista > 0 | R$ 4.668,36 | 0 | ✅ |
 | 7 | TIR > TMA | 106,9% | 12% | ✅ |
 | 8 | Payback < horizonte | 0,91 ano | 5 anos | ✅ |

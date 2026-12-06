@@ -19,7 +19,7 @@ TMA de 12% a.a. · horizonte de 5 anos · tarifa de R$ 0,85/kWh · 12 h/dia, 22 
 ## Indicadores (cenário base)
 | VPL | TIR | Payback simples | Payback descontado | Índice de lucratividade |
 |---|---|---|---|---|
-| R$ 12.715,51 | 106,9% a.a. | 0,91 ano | 1,02 ano | 3,96 |
+| R$ 12.715,50 | 106,9% a.a. | 0,91 ano | 1,02 ano | 3,96 |
 
 ## Cenários
 | | Pessimista | Base | Otimista |
@@ -28,7 +28,7 @@ TMA de 12% a.a. · horizonte de 5 anos · tarifa de R$ 0,85/kWh · 12 h/dia, 22 
 | Tarifa (R$/kWh) | 0,70 | 0,85 | 1,00 |
 | Investimento | +20% | — | −5% |
 | Benefício anual | R$ 2.726,82 | R$ 4.720,54 | R$ 6.351,01 |
-| **VPL** | **R$ 4.668,36** | **R$ 12.715,51** | **R$ 18.808,01** |
+| **VPL** | **R$ 4.668,36** | **R$ 12.715,50** | **R$ 18.808,01** |
 | TIR | 44,4% | 106,9% | 154,0% |
 | Payback | 1,89 ano | 0,91 ano | 0,64 ano |
 
