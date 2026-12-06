@@ -41,15 +41,19 @@ O teste simulado está na aba `Verificacao` da planilha. No cenário base, os no
 | # | Tarefa | Responsável | Evidência | Situação | Issue |
 |---|---|---|---|---|---|
 | T1 | [Levantamento da instalação atual](issues/tarefas/T1_Levantamento.md) | João Vytor | [Levantamento da oficina](entregaveis/01_Levantamento_instalacao_atual.md) | Concluída | [#7](https://github.com/Dunmingham/retrofit-led-oficina/issues/7) |
-| T2 | [Cálculo luminotécnico e especificação do LED](issues/tarefas/T2_Luminotecnico.md) | Lucas Dunmingham | [Especificação dos tubos LED](entregaveis/02_Especificacao_tecnica_LED.md) | Em revisão | [#8](https://github.com/Dunmingham/retrofit-led-oficina/issues/8) |
+| T2 | [Cálculo luminotécnico e especificação do LED](issues/tarefas/T2_Luminotecnico.md) | Lucas Dunmingham | [Especificação dos tubos LED](entregaveis/02_Especificacao_tecnica_LED.md) | Concluída | [#8](https://github.com/Dunmingham/retrofit-led-oficina/issues/8) |
 | T3 | [Orçamento e pesquisa de preços](issues/tarefas/T3_Orcamento.md) | João Vytor | [Orçamento](entregaveis/03_Orcamento.md) | Concluída | [#9](https://github.com/Dunmingham/retrofit-led-oficina/issues/9) |
 | T4 | [Planilha de viabilidade e cenários](issues/tarefas/T4_Viabilidade.md) | Lucas Dunmingham | [Planilha de viabilidade](entregaveis/04_Estudo_viabilidade_retrofit_LED.xlsx) | Concluída | [#10](https://github.com/Dunmingham/retrofit-led-oficina/issues/10) |
 | T5 | [Plano de execução, segurança e descarte](issues/tarefas/T5_Plano_execucao.md) | João Vytor | [Execução e descarte](entregaveis/05_Plano_execucao_e_descarte.md) | Concluída | [#11](https://github.com/Dunmingham/retrofit-led-oficina/issues/11) |
-| T6 | [Teste/verificação da solução](issues/tarefas/T6_Teste.md) | Lucas Dunmingham | [Relatório de teste](entregaveis/06_Relatorio_teste.md) + aba Verificacao | Em revisão | [#12](https://github.com/Dunmingham/retrofit-led-oficina/issues/12) |
-| T7 | [Revisão da entrega e registro do quadro](issues/tarefas/T7_Revisao_README.md) | João Vytor | [historico](historico/) + README | A fazer | [#13](https://github.com/Dunmingham/retrofit-led-oficina/issues/13) |
+| T6 | [Teste/verificação da solução](issues/tarefas/T6_Teste.md) | Lucas Dunmingham | [Relatório de teste](entregaveis/06_Relatorio_teste.md) + aba Verificacao | Concluída | [#12](https://github.com/Dunmingham/retrofit-led-oficina/issues/12) |
+| T7 | [Revisão da entrega e registro do quadro](issues/tarefas/T7_Revisao_README.md) | João Vytor | [historico](historico/) + README | Concluída | [#13](https://github.com/Dunmingham/retrofit-led-oficina/issues/13) |
 
-## O que falta para a entrega
+## Fechamento
 
-As entregas P1 a P5 estão no quadro como concluídas. O cálculo de iluminação e o teste ainda estão em revisão. Depois da revisão, ficam as capturas do quadro e do histórico de T2 e T6 e a conferência do acesso do professor.
+As entregas P1 a P6 e as sete tarefas estão concluídas no quadro. João Vytor revisou o cálculo e o teste. O repositório e o quadro são públicos.
+
+- [Quadro final](historico/quadro_final.jpg)
+- [Histórico da T2](historico/historico_T2.jpg) e [revisão do cálculo](https://github.com/Dunmingham/retrofit-led-oficina/issues/8#issuecomment-7449573132)
+- [Histórico da T6](historico/historico_T6.jpg) e [revisão do teste](https://github.com/Dunmingham/retrofit-led-oficina/issues/12#issuecomment-7449577340)
 
 A primeira proposta, com tubos de 18 W, chegava a 384 lux. O cálculo foi refeito para 24 W, e os sensores de presença ficaram fora do estudo por falta de dados de ocupação. [Registro da mudança](issues/entregas/P4_Mudanca_controlada.md)
